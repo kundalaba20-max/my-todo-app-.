@@ -1,0 +1,18 @@
+# My To-Do List
+
+tasks = ["Get an Ausbildung", "Start the Ausbildung in September"]
+
+print("My Goals:")
+for task in tasks:
+  print("- " + task)
+
+# Add a new goal
+new_task = input("Add another goal: ")
+
+if new_task == "":
+  print("You didn't type anything!")
+else:
+  tasks.append(new_task)
+  print("Updated List:")
+  for task in tasks:
+    print("- " + task)
